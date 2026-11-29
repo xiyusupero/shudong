@@ -3,8 +3,8 @@ window.TREEHOLE_DATA = {
   "title": "西语树洞",
   "account": "西语SuperO",
   "count": 507,
-  "answers": 542,
-  "entries": 1049,
+  "answers": 548,
+  "entries": 1055,
   "topics": [
    "学习考证",
    "考研升学",
@@ -21,7 +21,7 @@ window.TREEHOLE_DATA = {
    "经验",
    "避雷"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "latest": [
    "551",
    "550",
@@ -6846,7 +6846,32 @@ window.TREEHOLE_DATA = {
    "topic": "Offer 选择",
    "type": "提问",
    "text": "收到了济南某液体运输公司的 offer。\n\n基础薪资很低，4k；另外 3k 绩效。五险一金按最低标准交。外派墨西哥的话，每天补贴一百二三十刀，包住宿，无提成。\n\n这个 offer 可以接吗？有前辈能帮忙分析一下吗？孩子没招了，就这个薪资高一点……",
-   "answers": []
+   "answers": [
+    {
+     "text": "吃的话花销不低哦，是不是出差性质会很多呢",
+     "source": "wechat"
+    },
+    {
+     "text": "120刀还算可以",
+     "source": "wechat"
+    },
+    {
+     "text": "4k没提成不管吃去干嘛",
+     "source": "wechat"
+    },
+    {
+     "text": "去吃西北风吗",
+     "source": "wechat"
+    },
+    {
+     "text": "不会是玫德集团吧",
+     "source": "wechat"
+    },
+    {
+     "text": "刀的话我觉得挺好的",
+     "source": "wechat"
+    }
+   ]
   }
  ]
 };
