@@ -3,8 +3,8 @@ window.TREEHOLE_DATA = {
   "title": "西语树洞",
   "account": "西语SuperO",
   "count": 508,
-  "answers": 549,
-  "entries": 1057,
+  "answers": 550,
+  "entries": 1058,
   "topics": [
    "学习考证",
    "考研升学",
@@ -23,8 +23,8 @@ window.TREEHOLE_DATA = {
   ],
   "updated": "2026-12-14",
   "latest": [
-   "551",
    "552",
+   "551",
    "550",
    "549"
   ]
@@ -6884,7 +6884,12 @@ window.TREEHOLE_DATA = {
    "topic": "学习考证",
    "type": "提问",
    "text": "怎么去收集一下拉美，或者西班牙语日常用语，或者网络热梗呢?",
-   "answers": []
+   "answers": [
+    {
+     "text": "可以直接搜jerga之类的关键词。或者去洋抖搜拉美博主看看日常vlog",
+     "source": "wechat"
+    }
+   ]
   }
  ]
 };
