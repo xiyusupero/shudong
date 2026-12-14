@@ -3,8 +3,8 @@ window.TREEHOLE_DATA = {
   "title": "西语树洞",
   "account": "西语SuperO",
   "count": 508,
-  "answers": 548,
-  "entries": 1056,
+  "answers": 549,
+  "entries": 1057,
   "topics": [
    "学习考证",
    "考研升学",
@@ -21,10 +21,10 @@ window.TREEHOLE_DATA = {
    "经验",
    "避雷"
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "latest": [
-   "552",
    "551",
+   "552",
    "550",
    "549"
   ]
@@ -6847,6 +6847,10 @@ window.TREEHOLE_DATA = {
    "type": "提问",
    "text": "收到了济南某液体运输公司的 offer。\n\n基础薪资很低，4k；另外 3k 绩效。五险一金按最低标准交。外派墨西哥的话，每天补贴一百二三十刀，包住宿，无提成。\n\n这个 offer 可以接吗？有前辈能帮忙分析一下吗？孩子没招了，就这个薪资高一点……",
    "answers": [
+    {
+     "text": "确实是玫德集团 有了解的姐妹吗…",
+     "source": "wechat"
+    },
     {
      "text": "吃的话花销不低哦，是不是出差性质会很多呢",
      "source": "wechat"
